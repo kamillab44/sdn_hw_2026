@@ -16,7 +16,7 @@ from os_ken.controller import ofp_event
 from os_ken.controller.handler import MAIN_DISPATCHER, set_ev_cls
 from os_ken.lib import hub
 
-from common.forwarding import ForwardingSwitch
+from common.forwarding import FORWARD_COOKIE, FULL_COOKIE_MASK, ForwardingSwitch
 from common.metrics import MetricsPublisher
 from common.ofp_helpers import forwarding_counters
 from tasks.task_1.monitor import FlowRateTracker
